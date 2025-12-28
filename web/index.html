@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ML – Y Học Hệ | Web</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <h1>ML – Y Học Hệ</h1>
+        <p class="sub">Nhập InputV12 → chạy engine → nhận phác đồ 7 ngày (online-ready).</p>
+      </div>
+      <div class="pill">Core v1.1 • InputV12</div>
+    </header>
+
+    <section class="card">
+      <h2>Checklist an toàn</h2>
+      <div class="grid flags" id="flags"></div>
+      <button class="btn secondary" id="btnTriage">Kiểm tra dấu hiệu đỏ</button>
+      <div class="note" id="triageResult"></div>
+    </section>
+
+    <section class="card">
+      <h2>Nhập dữ liệu (InputV12)</h2>
+      <div class="grid form" id="form"></div>
+
+      <div class="row">
+        <label class="chk"><input type="checkbox" id="followup" /> Follow-up (sau 7 ngày nhập lại)</label>
+        <label class="chk"><input type="checkbox" id="include_details" checked /> Include details (program chi tiết)</label>
+        <label class="chk"><input type="checkbox" id="debug" /> Debug</label>
+      </div>
+
+      <div class="row">
+        <button class="btn" id="btnRun">Tạo phác đồ 7 ngày</button>
+        <button class="btn secondary" id="btnHistory">Xem lịch sử</button>
+      </div>
+
+      <details class="jsonbox">
+        <summary>Xem JSON sẽ gửi</summary>
+        <pre id="jsonPreview"></pre>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Kết quả</h2>
+      <div id="result"></div>
+    </section>
+
+    <section class="card">
+      <h2>Lịch sử (user cookie)</h2>
+      <div id="history"></div>
+    </section>
+
+    <footer class="foot">
+      <div>© ML – Y Học Hệ • Web bundle for Render</div>
+      <div class="muted">Không thay thế tư vấn y khoa. Nếu có dấu hiệu đỏ, liên hệ cơ sở y tế.</div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
